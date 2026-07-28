@@ -22,7 +22,7 @@ try:
                 port_count[row[3]] += 1
 
 except FileNotFoundError as e:
-    print("ERROR: Please check the file path.")
+    print("ERROR: Please check the file path.") 
     print("Message of the python", e)
     exit()
 
